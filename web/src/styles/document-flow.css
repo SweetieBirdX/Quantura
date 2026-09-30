@@ -1,0 +1,67 @@
+.p3-document-layout { grid-template-columns: minmax(0, 1fr) 330px; }
+.p3-document-layout > *, .p3-document-layout .stack { min-width: 0; }
+.pending-work { margin-bottom: 24px; background: #f8fbf9; }
+.pending-work-row { display: flex; align-items: center; justify-content: space-between; gap: 22px; margin-top: 20px; border-top: 1px solid #e2eae5; padding-top: 18px; }
+.pending-work-row strong { font-size: 0.9375rem; font-weight: 550; }
+.pending-work-row p { font-size: 0.8125rem; line-height: 1.7; color: #70847a; margin-top: 5px; }
+.pending-work-row > a { flex-shrink: 0; }
+.credential-heading { font-size: 0.8125rem; font-weight: 600; margin: 24px 0 4px; }
+.access-checks, .signature-components { list-style: none; padding: 0; margin: 22px 0; }
+.access-checks li { display: flex; align-items: center; gap: 13px; padding: 13px 0; border-bottom: 1px solid #edf1ee; font-size: 0.8125rem; }
+.access-checks .status-badge { margin-left: auto; }
+.step-token, .timeline-token { width: 28px; height: 28px; flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #dce7df; background: #f3f7f4; color: #8a9c90; border-radius: 50%; font-size: 0.75rem; }
+.step-token.is-complete, .timeline-token.is-complete { background: #e7f4eb; border-color: #c4dfcd; color: #3e7655; }
+.access-document-link { margin-top: 20px; }
+.claim-grid, .storage-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 24px; }
+.claim-grid section { padding: 16px; background: #f1f7f3; border: 1px solid #e1ebe4; border-radius: 8px; }
+.claim-grid section:last-child { background: #f7f8f8; }
+.claim-grid h3, .storage-grid h3 { display: flex; gap: 7px; align-items: center; font-size: 0.8125rem; font-weight: 600; }
+.claim-grid ul { padding-left: 15px; list-style: disc; margin: 13px 0 0; }
+.claim-grid li, .claim-grid p { font-size: 0.75rem; color: #688074; line-height: 1.85; margin-top: 8px; }
+.storage-panel summary { font-size: 0.875rem; font-weight: 600; cursor: pointer; }
+.storage-grid code, .digest-details code { font-size: 0.75rem; overflow-wrap: anywhere; line-height: 1.8; }
+.storage-panel .inline-note { margin: 22px 0 0; }
+.document-check-panel .wide-button { margin-top: 14px; }
+.document-check-panel .detail-list { margin-block: 13px 0; }
+.document-check-panel .section-label, .signature-panel .section-label { display: block; font-size: 0.75rem; margin-bottom: 8px; }
+.content-choice { margin-top: 22px; padding: 14px; border: 1px solid #e1e8e3; border-radius: 8px; }
+.content-choice legend { padding: 0 5px; font-size: 0.75rem; color: #708679; }
+.content-choice label { display: flex; align-items: center; gap: 8px; font-size: 0.75rem; padding: 5px 0; cursor: pointer; }
+.content-choice input { accent-color: #34694f; }
+.integrity-result { margin-top: 14px; }
+.variant-note { border: 1px solid #ead9bb; background: #fff7e6; border-radius: 6px; padding: 12px; font-size: 0.75rem; color: #9b762e; }
+.specification-table { white-space: normal; font-size: 0.75rem; margin-top: 28px; }
+.specification-table caption { text-align: left; font-size: 0.75rem; font-weight: 600; color: #526b5e; margin-bottom: 10px; }
+.specification-table th { width: 35%; padding: 12px 10px 12px 0; }
+.specification-table td { font-size: 0.75rem; padding: 12px 0 12px 10px; }
+.signature-context { font-size: 0.75rem; color: #7b8d80; line-height: 1.9; margin-top: 16px; }
+.signature-components li { display: flex; gap: 10px; align-items: center; padding: 14px 0; border-top: 1px solid #e7ede8; }
+.signature-components strong { font-size: 0.8125rem; font-weight: 600; }
+.signature-components small { display: block; font-size: 0.75rem; color: #7d8f82; margin-top: 3px; }
+.signature-components li > span:last-child { margin-left: auto; font-size: 0.75rem; color: #6d8878; }
+.signature-components li.is-invalid > span:last-child { color: #a64e3e; }
+.fixture-controls { font-size: 0.75rem; color: #73867a; }
+.fixture-controls summary { cursor: pointer; padding: 8px 0; }
+.fixture-controls label { display: block; margin: 12px 0 6px; }
+.fixture-controls select { width: 100%; padding: 10px; border: 1px solid #dce5de; border-radius: 6px; color: #355748; background: white; }
+.signature-panel .wide-button { margin-top: 16px; }
+.approval-timeline ol { list-style: none; padding: 0; margin: 24px 0 0; }
+.approval-timeline li { display: flex; align-items: flex-start; gap: 14px; padding: 18px 0; border-top: 1px solid #e5ece7; }
+.approval-timeline li > div { flex: 1; min-width: 0; }
+.approval-timeline strong { font-size: 0.8125rem; font-weight: 550; }
+.approval-timeline li p, .approval-timeline small { font-size: 0.75rem; color: #7c8f81; margin-top: 5px; display: block; line-height: 1.6; }
+.approval-timeline .status-badge { font-size: 0.75rem; }
+.review-handoff { margin-top: 18px; padding: 16px; background: #f0f6f2; border-radius: 8px; }
+.review-handoff p { font-size: 0.75rem; line-height: 1.8; color: #607c69; margin-bottom: 12px; }
+.review-handoff button { font-size: 0.75rem; }
+.signature-history details { padding: 16px 0; border-top: 1px solid #e5ece7; font-size: 0.75rem; }
+.signature-history summary { cursor: pointer; font-weight: 550; }
+.signature-history p { font-size: 0.75rem; color: #7c8f81; margin: 9px 0; }
+.signature-history code { overflow-wrap: anywhere; font-size: 0.75rem; color: #8e9f93; }
+.signature-history-components { display: flex; gap: 15px; margin: 15px 0; font-size: 0.75rem; color: #3f7455; }
+.approval-complete { background: #edf7f0; border-color: #cfe5d5; }
+.approval-complete > svg { color: #4a8660; margin-bottom: 15px; }
+.approval-complete p { font-size: 0.8125rem; color: #658270; line-height: 1.8; margin: 13px 0 18px; }
+@media (max-width: 1190px) { .p3-document-layout { grid-template-columns: minmax(0,1fr) 300px; } .claim-grid, .storage-grid { grid-template-columns: 1fr; } .approval-timeline li { flex-wrap: wrap; } }
+@media (max-width: 970px) { .p3-document-layout { grid-template-columns: 1fr; } .p3-document-layout .document-side { display: grid; grid-template-columns: 1fr 1fr; grid-row: 1; } }
+@media (max-width: 640px) { .p3-document-layout .document-side { grid-template-columns: 1fr; } .pending-work-row { align-items: flex-start; flex-direction: column; gap: 14px; } .access-checks li { gap: 8px; font-size: 0.75rem; } .access-checks .status-badge { font-size: 0.75rem; padding: 5px; } .signature-history-components { flex-wrap: wrap; } }

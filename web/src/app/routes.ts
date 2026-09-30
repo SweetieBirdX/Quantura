@@ -1,0 +1,16 @@
+export const routes = {
+  overview: '/',
+  identity: '/identity',
+  workflow: '/sign',
+  audit: '/audit',
+  network: '/network',
+  auditEvent: (eventId: string) => '/audit?event=' + encodeURIComponent(eventId),
+  auditTarget: (targetId: string) => '/audit?target=' + encodeURIComponent(targetId),
+  auditBlock: (blockId: string) => '/audit?block=' + encodeURIComponent(blockId),
+  auditBatch: (batchId: string) => '/audit?batch=' + encodeURIComponent(batchId),
+  networkTransaction: (transactionId: string) => '/network?transaction=' + encodeURIComponent(transactionId),
+  document: (id: string, versionId?: string) => '/sign/documents/' + encodeURIComponent(id) + (versionId ? '?version=' + encodeURIComponent(versionId) : ''),
+  identityRequest: (documentId: string, versionId: string) => '/identity?document=' + encodeURIComponent(documentId) + '&version=' + encodeURIComponent(versionId),
+  lot: (id: string) => '/sign/lots/' + encodeURIComponent(id),
+  contract: (id = 'contract-k17') => '/sign/contracts/' + encodeURIComponent(id),
+}
